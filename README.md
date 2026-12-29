@@ -10,7 +10,7 @@
 - 🧠 Passionate about building modern, user-friendly, and scalable web applications.
 - 🛠️ 3+ years of hands-on experience in frontend and full-stack development.
 - 🚀 Always exploring the latest in JavaScript frameworks and UI/UX best practices.
-- 🌐 Portfolio: [https://shariful-portfolio-tau.vercel.app](https://portfolio.shariful.site)
+- 🌐 Portfolio: [https://portfolio.shariful.site](https://portfolio.shariful.site)
 - 📫 Reach me at: sharifulafsar@outlook.com
 
 ---
